@@ -3,7 +3,7 @@
 ## GET /services
 _returns all services filtered by any supplied parameter(s)_
 
-_a service that authorizes, authorizes government aid to pay for the other services_
+_a service that authorises, authorises government aid to pay for the other services_
 
 **parameters**
 ```
@@ -120,7 +120,7 @@ _updates an existing region. Requires superadmin rights_
     producttype: integer,
     ground: integer,
     adult: boolean,
-    authorizes: boolean,
+    authorises: boolean,
     organisation: {
       name: string,
       description: string,
@@ -129,3 +129,18 @@ _updates an existing region. Requires superadmin rights_
   ]
 }
 ```
+
+# Organisations
+
+## GET /organisations
+_returns all organisations without children_
+
+**response**
+```
+{
+  name: string,
+  description: string,
+  contact_information: string
+}
+```
+
