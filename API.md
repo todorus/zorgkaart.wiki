@@ -6,6 +6,7 @@ _returns all services filtered by any supplied parameter(s)_
 _a service that authorizes, authorizes government aid to pay for the other services_
 
 **parameters**
+```
 producttype integer
 ground integer
 adult integer (0 or 1)
