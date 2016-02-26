@@ -1,3 +1,35 @@
+# Services
+
+## GET /services
+_returns all services filtered by any supplied parameter(s)_
+
+_a service that authorizes, authorizes government aid to pay for the other services_
+
+**parameters**
+producttype integer
+ground integer
+adult integer (0 or 1)
+postalcode string
+```
+
+**response**
+```
+[
+  {
+     id: integer,
+     producttype: integer,
+     ground: integer,
+     adult: boolean,
+     authorizes: boolean,
+     organisation: {
+       name: string,
+       description: string,
+       contact_information: string
+     }
+  }
+]
+```
+
 # Regions
 
 ## GET /regions
@@ -83,9 +115,16 @@ _updates an existing region. Requires superadmin rights_
   description,  
   area: geojson,
   services: [
-    name: string,
-    description: string,
-    contact_information: string
+    id: integer,
+    producttype: integer,
+    ground: integer,
+    adult: boolean,
+    authorizes: boolean,
+    organisation: {
+      name: string,
+      description: string,
+      contact_information: string
+    }
   ]
 }
 ```
