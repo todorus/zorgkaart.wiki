@@ -7,10 +7,10 @@ _a service that authorizes, authorizes government aid to pay for the other servi
 
 **parameters**
 ```
-producttype integer
-ground integer
-adult integer (0 or 1)
-postalcode string
+producttype: integer
+ground: integer
+adult: integer (0 or 1)
+postalcode: string
 ```
 
 **response**
