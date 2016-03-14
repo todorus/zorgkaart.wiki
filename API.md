@@ -3,7 +3,7 @@
 ## GET /services
 _returns all services filtered by any supplied parameter(s)_
 
-_a service that authorises, authorises government aid to pay for the other services_
+_a service that has authorises set to true, authorises government aid to pay for the other services_
 
 **parameters**
 ```
@@ -21,7 +21,7 @@ postalcode: string
      producttype: integer,
      ground: integer,
      adult: boolean,
-     authorizes: boolean,
+     authorises: boolean,
      organisation: {
        name: string,
        description: string,
@@ -34,7 +34,14 @@ postalcode: string
 # Regions
 
 ## GET /regions
-_returns all the known regions without children_
+_returns all regions filtered by any supplied parameter(s)_
+
+**parameters**
+```
+query: string (search for matching name)
+limit: integer (defaults to 10)
+page: integer (defaults to 0)
+```
 
 **response**
 ```
