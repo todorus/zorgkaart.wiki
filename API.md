@@ -141,11 +141,13 @@ _Converts Regions to their smallest components (atom). In OpenKaart, postal code
 
 **response**
 ```
-{
-  id: integer,
-  name: string,  
-  area: geojson
-}
+[
+  {
+    id: integer,
+    name: string,  
+    area: geojson
+  }
+]
 ```
 
 # Organisations
