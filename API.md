@@ -48,7 +48,6 @@ _returns all the known regions without children_
 ]
 ```
 
-
 ## GET /regions/:id
 _returns the region with its children_
 
@@ -130,6 +129,25 @@ _updates an existing region. Requires superadmin rights_
 }
 ```
 
+## POST /regions/atomize
+_Converts Regions to their smallest components (atom). In OpenKaart, postal codes are the smallest possible component, so this method will return a collection of postal codes that make up the same surface as the supplied Regions._
+
+**request**
+```
+[
+  integer (Region.id)
+]
+```
+
+**response**
+```
+{
+  id: integer,
+  name: string,  
+  area: geojson
+}
+```
+
 # Organisations
 
 ## GET /organisations
@@ -143,4 +161,3 @@ _returns all organisations without children_
   contact_information: string
 }
 ```
-
