@@ -141,7 +141,7 @@ _Converts Regions to their smallest components (atom). In OpenKaart, postal code
 
 **request**
 ```
-[
+regions: [
   integer (Region.id)
 ]
 ```
