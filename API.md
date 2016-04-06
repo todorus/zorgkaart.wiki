@@ -157,6 +157,28 @@ regions: [
 ]
 ```
 
+## POST /regions/merge
+_Converts Regions to a single encompassing region_
+
+**request**
+```
+regions: [
+  integer (Region.id)
+]
+```
+
+**response**
+```
+[
+  {
+    id: integer,
+    name: string,
+    description: string,
+    area: geojson
+  }
+]
+```
+
 # Organisations
 
 ## GET /organisations
