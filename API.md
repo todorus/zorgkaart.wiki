@@ -82,7 +82,10 @@ _creates a new region. Requires superadmin rights_
   id: integer,
   name: string,
   description,  
-  area: geojson
+  area: geojson,
+  children: [
+    integer (Region.id)
+  ]
 }
 ```
 
