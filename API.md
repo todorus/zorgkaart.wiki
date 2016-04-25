@@ -79,10 +79,8 @@ _creates a new region. Requires superadmin rights_
 **request**
 ```
 {
-  id: integer,
   name: string,
   description,  
-  area: geojson,
   children: [
     integer (Region.id)
   ]
