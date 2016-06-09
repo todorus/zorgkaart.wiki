@@ -193,3 +193,30 @@ _returns all organisations without children_
   contact_information: string
 }
 ```
+
+## POST /organisations
+_Creates a new organisation. Only the name is required_
+
+**request**
+```
+{
+  name: string,
+  description: string,
+  contact_information: string,
+  regions: [ 
+    integer (Region.id) 
+  ]
+}
+```
+
+**response**
+```
+[
+  {
+    id: integer,
+    name: string,
+    description: string,
+    area: geojson
+  }
+]
+```
