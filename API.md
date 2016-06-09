@@ -194,6 +194,26 @@ _returns all organisations without children_
 }
 ```
 
+## GET /organisations/:id
+_returns a full organisation_
+
+**response**
+```
+{
+  name: string,
+  description: string,
+  contact_information: string,
+  regions: [
+    {
+      id: integer,
+      name: string,
+      description: string,
+      area: geojson
+    }
+  ]
+}
+```
+
 ## POST /organisations
 _Creates a new organisation. Only the name is required_
 
