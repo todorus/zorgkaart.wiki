@@ -231,12 +231,17 @@ _Creates a new organisation. Only the name is required_
 
 **response**
 ```
-[
-  {
-    id: integer,
-    name: string,
-    description: string,
-    area: geojson
-  }
-]
+{
+  name: string,
+  description: string,
+  contact_information: string,
+  regions: [
+    {
+      id: integer,
+      name: string,
+      description: string,
+      area: geojson
+    }
+  ]
+}
 ```
